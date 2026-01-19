@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: bot\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: en\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+
+msgid "welcome_new"
+msgstr "👋 Welcome!"
+
+msgid "welcome_back"
+msgstr "🔄 Welcome back!"
+
+msgid "hello_bot"
+msgstr "🤖 Hi! I am your Telegram bot."
+
+msgid "user_id_msg"
+msgstr "🆔 Your user_id: {user_id}"
+
+msgid "buy_script"
+msgstr "🛒 Buy script"
+
+msgid "my_scripts"
+msgstr "📂 My scripts"
+
+msgid "help_btn"
+msgstr "❓ Help"
+
+msgid "referral_program"
+msgstr "👥 Referral program"
+
+msgid "bonus"
+msgstr "🎁 Bonus"
+
+msgid "buy-script-solution-text"
+msgstr ""
+"<b>💼 Buying a solution — fast and convenient</b>\n\n"
+"<b>1️⃣ Pay for the order</b>\n"
+"We accept your payment and start working immediately.\n\n"
+"<b>2️⃣ Receive your solution via TestClicker</b>\n"
+"Delivered right on time, without delays.\n\n"
+"<b>🔐 We guarantee:</b>\n"
+"• Full confidentiality\n"
+"• Timely delivery\n"
+"• A functional, verified solution"
+
+
+msgid "refferal_program_text"
+msgstr "👥 Earn rewards by inviting friends! Start sharing now."
+
+

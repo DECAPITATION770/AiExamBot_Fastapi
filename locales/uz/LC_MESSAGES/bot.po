@@ -1,0 +1,56 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: bot\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"PO-Revision-Date: 2025-01-01 00:00+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgid "welcome_new"
+msgstr "👋 Xush kelibsiz!"
+
+msgid "welcome_back"
+msgstr "🔄 Qaytganingizdan xursandmiz!"
+
+msgid "hello_bot"
+msgstr "🤖 Salom! Men sizning Telegram botingizman."
+
+msgid "user_id_msg"
+msgstr "🆔 Sizning user_id: {user_id}"
+
+msgid "buy_script"
+msgstr "🛒 Skript sotib olish"
+
+msgid "my_scripts"
+msgstr "📂 Mening skriptlarim"
+
+msgid "help_btn"
+msgstr "❓ Yordam"
+
+msgid "referral_program"
+msgstr "👥 Referal dasturi"
+
+msgid "bonus"
+msgstr "🎁 Bonus"
+
+msgid "buy-script-solution-text"
+msgstr ""
+"<b>💼 YeCHIM SOTIB OLISH — tez va qulay</b>\n\n"
+"<b>1️⃣ Buyurtmani to‘lang</b>\n"
+"To‘lov qabul qilinadi va jarayon darhol boshlanadi.\n\n"
+"<b>2️⃣ TestClicker orqali yechimni oling</b>\n"
+"Belgilangan vaqtda, kechikishlarsiz yetkaziladi.\n\n"
+"<b>🔐 Biz kafolatlaymiz:</b>\n"
+"• To‘liq maxfiylik\n"
+"• O‘z vaqtida yetkazib berish\n"
+"• Ishonchli va sinovdan o‘tgan yechim"
+
+
+msgid "refferal_program_text"
+msgstr "👥 Doʻstlarni taklif qilib mukofotlar oling! Hoziroq ulashishni boshlang."
+
